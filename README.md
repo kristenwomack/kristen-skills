@@ -1,8 +1,8 @@
 # kristen-skills
 
-This repo is a collection of **examples of AI skills I actually use** in my day-to-day work. They're personal: tuned to my voice, my preferences, and the kinds of tasks I do regularly. Sharing them in case they're useful as references, starting points, or inspiration for your own.
+This repo is a collection of **examples of AI skills I use** in my day-to-day work. They're personal: tuned to my voice, my preferences, and the kinds of tasks I do regularly. Sharing as references, starting points, or inspiration for your own.
 
-These aren't a polished product. They're working artifacts, kept here so I (and anyone else) can grab, fork, and adapt them.
+They are working artifacts, kept here so I (and anyone else) can grab, fork, and adapt them.
 
 ## What's a "skill"?
 
