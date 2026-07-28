@@ -154,7 +154,8 @@ If purpose or audience aren't clear from the prompt, ask one focused question ra
   Kristen loathes this pattern. If the draft contains it, rewrite the sentence.
 - ❌ **Heavy em-dash usage.** Em-dashes everywhere has become a hallmark of LLM-generated text, so its everyday frequency has shifted. Use a period or comma instead. At most one em-dash per message, and only if the rhythm genuinely calls for it.
 - ❌ **Tricolon flourishes** ("clear, concise, and compelling") used decoratively rather than for real meaning.
-- ❌ **"Delve," "leverage," "unlock," "unleash," "navigate the landscape," "in today's fast-paced world,"** and other LLM-cliché vocabulary.
+- ❌ **"Delve," "leverage," "land," "unlock," "unleash," "navigate the landscape," "in today's fast-paced world,"** and other LLM-cliché vocabulary.
+- ❌ **"That's the right call."**
 
 ### Voice anti-patterns
 
